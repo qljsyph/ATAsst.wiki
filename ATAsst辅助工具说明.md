@@ -1,0 +1,12 @@
+# 如何安装
+1、执行一键脚本
+2、成功运行后输入AT进入主菜单
+3、选择安装、选择需要安装的核心根据系统的cpu架构进行选择。可参阅[官方文档](https://github.com/MetaCubeX/mihomo/wiki/FAQ)
+4、上传yaml文件命名为config.yaml至/etc/mihomo目录下
+5、运行
+6、控制面板：ip+端口/ui，例：10.10.10.1：9090/ui
+7、非脚本更新、重启均可由控制面板实现
+8、常用工具可以用于首次安装调试
+
+#更新日志
+https://github.com/qljsyph/ATAsst/wiki/更新日志
