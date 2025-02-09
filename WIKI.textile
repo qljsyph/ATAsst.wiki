@@ -1,0 +1,3 @@
+Welcome to the ATshell wiki!
+# "ATAsst辅助工具说明":https://github.com/qljsyph/ATAsst/wiki/更新日志
+# "更新日志":https://github.com/qljsyph/ATAsst/wiki/更新日志
