@@ -1,6 +1,6 @@
 **# 如何安装：**
 > [!IMPORTANT]
-> 需要root环境、建议使用debian系统
+> 需要root环境、建议使用debian系统、开启tun模式
 
 1.执行一键脚本
 
