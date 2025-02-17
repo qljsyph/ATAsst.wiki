@@ -4,9 +4,10 @@
 
 2.成功运行后输入AT进入主菜单
 
-3.选择安装、选择需要安装的核心根据系统的cpu架构进行选择。可参阅[官方文档](https://github.com/MetaCubeX/mihomo/wiki/FAQ)
+3.选择安装、选择需要安装的核心根据系统的cpu架构进行选择。可参阅[MetaCubeX官方文档](https://github.com/MetaCubeX/mihomo/wiki/FAQ)
 
-4.上传yaml文件命名为config.yaml至/etc/mihomo目录下，点击运行（ubuntu可能会报重启错误networking service not found，忽略直接reboot）
+4.可选择使用工具默认配置文件或使用自定义配置文件文件名需为config.yaml
+（ubuntu可能会报重启错误networking service not found，忽略直接reboot）
 
 5.控制面板：ip+端口/ui
 
