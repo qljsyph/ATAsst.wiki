@@ -8,8 +8,7 @@
 
 3.选择安装、选择需要安装的核心根据系统的cpu架构进行选择。可参阅[MetaCubeX官方文档](https://github.com/MetaCubeX/mihomo/wiki/FAQ)
 
-4.可选择使用工具默认配置文件或使用自定义配置文件文件名需为config.yaml
-（ubuntu可能会报重启错误networking service not found，忽略直接reboot）
+4.可选择使用工具默认配置文件或自定义配置
 
 5.首次启动需使用运行
 
@@ -23,7 +22,7 @@
 
 1.下载更新卡住不动基本是网络问题
 
-2.安装完成后无法运行，先查看安装日志。日志正常可尝试重启系统
+2.安装完成后无法运行，先查看运行状态和内核日志，再查看安装日志。日志正常可尝试重启系统。
 
 **#更新日志**
 https://github.com/qljsyph/ATAsst/wiki/更新日志
