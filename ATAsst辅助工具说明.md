@@ -18,7 +18,7 @@
 
 7.针对内核操作均可由控制面板实现
 
-8.Armbian网络配置固化静态ip，静态ip和dhcp自由切换
+8.Armbian网络配置固化静态ip，静态ip和dhcp自由切换，其他使用networkmanager系统未测试。
 
 **# 常见问题：**
 
